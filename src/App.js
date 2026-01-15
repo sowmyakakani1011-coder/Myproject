@@ -16,7 +16,6 @@ function App() {
           I enjoy creating simple and user-friendly web pages.
         </p>
       </section>
-
       <section className="grid">
         <div className="card">
           <h3>About Me</h3>
@@ -49,7 +48,7 @@ function App() {
             github.com/Ksowmya
           </a>
         </p>
-      </footer>
+      </footer
     </main>
   );
 }
